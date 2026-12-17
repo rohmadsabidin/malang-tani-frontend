@@ -32,7 +32,7 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
-          <Link
+          {/* <Link
             href="/cart"
             className="relative rounded-md bg-leaf-600 px-3 py-1.5 text-sm font-semibold text-white hover:bg-leaf-700"
           >
@@ -42,7 +42,7 @@ export default function Header() {
                 {itemCount}
               </span>
             )}
-          </Link>
+          </Link> */}
         </nav>
       </div>
     </header>
